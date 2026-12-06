@@ -1,0 +1,4 @@
+{
+  "hinweis": "Geprüfte Fehlalarme des Semgrep-Scans. Ein Eintrag gilt nur, wenn Datei, Regel UND das Merkmal 'enthaelt' (in der Fundstelle oder den 4 Zeilen danach) passen. Neue Einträge nur nach Prüfung und mit Begründung.",
+  "geprueft": []
+}
