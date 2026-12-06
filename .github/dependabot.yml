@@ -4,3 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Neue Fassungen erst nach 7 Tagen vorschlagen (Schutz vor frisch veroeffentlichten Schadpaketen);
+    # Sicherheitsupdates kommen trotzdem sofort.
+    cooldown:
+      default-days: 7
