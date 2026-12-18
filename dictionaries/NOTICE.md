@@ -19,6 +19,8 @@ Die Dateien sind **bearbeitete Fassungen** der Original-Listen:
 - Die Listen sind als `.txt.gz` gepackt und für die Verwendung in der App Tsimply9 aufbereitet.
 - Die deutsche Liste wurde um Wörter aus einem Nutzer-Wörterbuch ergänzt, einzelne bestehende
   Wörter wurden höher eingestuft.
+- In der deutschen und der englischen Liste wurden die Einträge „la“, „ka“, „jb“ und „jc“ entfernt
+  (sie standen als Zeichenfolgen aus den Untertiteln in den Listen und störten die Wortvorschläge).
 - Weitere Änderungen sind in der Git-Historie dieses Repositories dokumentiert.
 
 Die Dateien dürfen unter denselben Bedingungen (CC BY-SA 4.0), mit dieser Namensnennung und mit
@@ -38,7 +40,9 @@ Full license text: <https://creativecommons.org/licenses/by-sa/4.0/legalcode>
   <http://opus.nlpl.eu/OpenSubtitles2018.php>.
 - **Changes:** the lists were compressed to `.txt.gz` and prepared for use in the Tsimply9 app; the
   German list was extended with words from a user dictionary and some existing words were ranked
-  higher. Further changes are documented in the git history of this repository.
+  higher. The entries "la", "ka", "jb" and "jc" were removed from the German and English lists
+  (they were subtitle artefacts that disturbed word suggestions). Further changes are documented in
+  the git history of this repository.
 
 The files may be shared and adapted under the same terms (CC BY-SA 4.0), with this attribution and
 an indication of the changes.
